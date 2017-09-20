@@ -65,3 +65,9 @@ Finally, verify it's working by running the hello world container:
 
 Perform the recommended post-install steps found at https://docs.docker.com/engine/installation/linux/linux-postinstall/#manage-docker-as-a-non-root-user
 
+    sudo groupadd docker
+    ... # this probably already exists
+    sudo usermod -aG docker $USER
+    ...
+    sudo systemctl enable docker
+
