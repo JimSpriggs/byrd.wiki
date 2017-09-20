@@ -1,6 +1,14 @@
 Welcome to the byrd wiki!
 
 To set up a computer ready to run all this, start with Ubuntu 16.04.3.
+The examples below use a server called monster running with a user account called john.
+
+## Setup SSH
+    sudo apt-get install ssh
+
+From another machine, use ssh-copy-id to install your public key:
+
+    ssh-copy-id -i ~/.ssh/id_rsa john@monster
 
 ## Mount Synology Drives
 
