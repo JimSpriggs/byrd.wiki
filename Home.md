@@ -63,5 +63,5 @@ Finally, verify it's working by running the hello world container:
 
     sudo docker run hello-world
 
-Perform the recommended post-install steps found here https://docs.docker.com/engine/installation/linux/linux-postinstall/#manage-docker-as-a-non-root-user
+Perform the recommended post-install steps found at https://docs.docker.com/engine/installation/linux/linux-postinstall/#manage-docker-as-a-non-root-user
 
