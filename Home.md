@@ -2,7 +2,7 @@ Welcome to the byrd wiki!
 
 To set up a computer ready to run all this, start with Ubuntu 16.04.3.
 
-##Mount Synology Drives
+## Mount Synology Drives
 
 First create some directories:
 
@@ -31,5 +31,5 @@ To apply the mounts:
 
     sudo mount -a
 
-##Install Docker
+## Install Docker
 
