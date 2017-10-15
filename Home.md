@@ -71,6 +71,11 @@ Perform the recommended post-install steps found at https://docs.docker.com/engi
     ...
     sudo systemctl enable docker
 
+Install docker-compose
+
+    sudo apt install docker-compose
+    ...
+
 ## Create a sabnzbd docker container image
 
     docker create --name=sabnzbd -v /home/john/byrd:/config -v /home/john/Downloads:/downloads -v /home/john/Downloads/incomplete:/incomplete-downloads -e PGID=1000 -e PUID=1000 -e TZ=Europe/London -p 8080:8080 -p 9090:9090 linuxserver/sabnzbd
