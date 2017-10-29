@@ -100,7 +100,7 @@ Run docker-compose to configure and bring up the image:
 
     docker-compose up -d
 
-Now access the server via http://<server-ip-address>:6789
+Now access the server via http://server-ip-address:6789
 The initial username and password are nzbget / tegbzn6789
 
 ## Create a sabnzbd docker container image
